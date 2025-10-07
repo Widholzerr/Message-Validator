@@ -26,9 +26,6 @@ mvn test
 ```
 
 ## 👥 Autores
-- Aluno 1  
-- Aluno 2  
-
-PUCRS – Escola Politécnica  
-Disciplina: Verificação e Validação  
-Ano/Semestre: 2025/II
+- Pedro Widholzer  
+- Vinicius Matos
+- Gabriel Lopes
